@@ -80,6 +80,13 @@ The lab examined multicollinearity using correlation matrices (`cor()`), scatter
 Identifying and addressing multicollinearity is crucial in regression. For example, if **advertising budget** and **number of ads** are highly correlated, including both in the same model may distort results. Businesses can resolve this by removing or combining correlated predictors, ensuring the model is both stable and interpretable.
 
 ---
+## Reproducibility
+This work was completed using **RStudio within the uCertify lab environment**.  
+- R version: *4.x.x* (uCertify virtual environment)  
+- Key packages: `scatterplot3d`, `car`, `ggplot2`, `stripchart`, `anova`  
+- Dataset examples: `iris`, cereal dataset (sugar, fiber, ratings).
+
+---
 
 ## Skills Demonstrated
 - Built and evaluated multiple regression models in R.  
@@ -93,9 +100,14 @@ Identifying and addressing multicollinearity is crucial in regression. For examp
 
 ## Repository Structure
 - `README.md` — Full project explanation and reflections.  
-- `6501.png` to `6505.png` — Figures generated from each lab step.  
 
 ---
+
+## License
+This repository is licensed under the **MIT License** — meaning you are free to use, modify, and share the materials here, with attribution. See the [LICENSE](LICENSE) file for details.
+
+---
+
 
 ## Tags
 `r`, `rstudio`, `multiple-regression`, `model-building`, `predictive-analytics`, `data-visualization`, `confidence-intervals`, `anova`, `multicollinearity`
